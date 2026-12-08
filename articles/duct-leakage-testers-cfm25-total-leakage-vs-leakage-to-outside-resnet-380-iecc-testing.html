@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duct Leakage Testers: How CFM25 Tests Work and What the Numbers Mean | HVAC Zone</title>
+  <meta name="description" content="How a duct leakage tester measures CFM25, the difference between total leakage and leakage to outside, the equipment accuracy RESNET 380 requires, and the leakage limits in the 2021 IECC." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b4f8a'/%3E%3Cpath d='M8 12h16M8 16h12M8 20h8' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://www.hvaczonenj.com/articles/duct-leakage-testers-cfm25-total-leakage-vs-leakage-to-outside-resnet-380-iecc-testing.html",
+  "name": "Duct Leakage Testers: How CFM25 Tests Work and What the Numbers Mean",
+  "mainEntity": {
+    "@type": "Article",
+    "headline": "Duct Leakage Testers: How CFM25 Tests Work and What the Numbers Mean",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "author": {
+      "@type": "Organization",
+      "name": "HVAC Zone Team",
+      "url": "https://www.hvaczonenj.com/hub.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "HVAC Zone Inc",
+      "@id": "https://www.hvaczonenj.com/#business",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.hvaczonenj.com/img/hvac-zone-logo.png"
+      }
+    }
+  }
+}
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html" class="brand" aria-label="HVAC Zone home">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="10" fill="url(#bg)"/>
+            <path d="M9 14h22M9 20h16M9 26h10" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="30" cy="26" r="2.4" fill="#e07a1a"/>
+            <defs><linearGradient id="bg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#0b4f8a"/><stop offset="1" stop-color="#072f54"/></linearGradient></defs>
+          </svg>
+          <span><span class="brand-name">HVAC<b>Zone</b></span><span class="brand-sub">NJ Master Contractor</span></span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" role="list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../index.html#services">Services</a></li>
+          <li><a href="../index.html#service-area">Service Areas</a></li>
+          <li><a href="../brands.html">Brands</a></li>
+          <li><a href="../hub.html" class="is-active">Information Hub</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode"></button>
+          <a href="tel:+19736876386" class="btn btn--primary header-cta">Call 24/7</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <header class="article-hero">
+      <div class="container container--prose">
+        <div class="article-meta">
+          <span class="badge cat-tag">Tools</span>
+          <div class="article-byline">
+            <span class="avatar">HZ</span>
+            <span><strong>HVAC Zone Team</strong> · December 8, 2026 · 7 min read</span>
+          </div>
+        </div>
+        <h1>Duct Leakage Testers: How CFM25 Tests Work and What the Numbers Mean</h1>
+        <p class="article-lead">You cannot see most duct leaks, but you can measure them. A duct leakage tester pressurizes the duct system and reports how much air it takes to hold that pressure. Here is how the test works and how to read the result.</p>
+      </div>
+    </header>
+
+    <figure class="article-figure">
+      <svg viewBox="0 0 800 300" role="img" aria-label="Diagram of a duct leakage test: a calibrated fan connected at the return or air handler pressurizes sealed ductwork to 25 pascals while a manometer reads pressure and airflow; in the leakage-to-outside version a blower door also pressurizes the house to 25 pascals">
+        <rect width="800" height="300" fill="var(--color-surface-offset)"/>
+        <text x="400" y="30" text-anchor="middle" font-family="Space Grotesk" font-size="15" fill="var(--color-text)" font-weight="700">How a CFM25 Duct Leakage Test Is Set Up</text>
+        <g font-family="Inter" font-size="12" fill="var(--color-text)">
+          <rect x="60" y="120" width="110" height="70" rx="8" fill="#0f8a8a"/><text x="115" y="150" text-anchor="middle" fill="#fff">Calibrated</text><text x="115" y="167" text-anchor="middle" fill="#fff">fan + flow meter</text>
+          <line x1="170" y1="155" x2="240" y2="155" stroke="var(--color-text)" stroke-width="3"/>
+          <rect x="240" y="135" width="420" height="40" fill="none" stroke="var(--color-text)" stroke-width="3"/><text x="450" y="160" text-anchor="middle">Duct system held at 25 Pa (0.10 in. w.c.)</text>
+          <rect x="300" y="175" width="30" height="22" fill="#c2410c"/><rect x="450" y="175" width="30" height="22" fill="#c2410c"/><rect x="600" y="175" width="30" height="22" fill="#c2410c"/>
+          <text x="465" y="215" text-anchor="middle" font-size="11" fill="var(--color-text-muted)">Registers and grilles sealed during test</text>
+          <rect x="60" y="60" width="110" height="40" rx="6" fill="none" stroke="#0f8a8a" stroke-width="2"/><text x="115" y="85" text-anchor="middle">Manometer</text>
+          <line x1="115" y1="100" x2="115" y2="120" stroke="#0f8a8a" stroke-width="2"/>
+          <text x="450" y="85" text-anchor="middle" font-weight="600">Result: airflow needed to hold 25 Pa = CFM25</text>
+          <text x="450" y="250" text-anchor="middle" font-size="11">Leakage-to-outside test: blower door also holds the house at 25 Pa, so only leaks to outdoors are counted</text>
+        </g>
+        <text x="400" y="282" text-anchor="middle" font-family="Inter" font-size="10" fill="var(--color-text-muted)">Based on ANSI/RESNET/ICC 380-2022 test procedures. Simplified diagram.</text>
+      </svg>
+    </figure>
+
+    <article class="section section--tight">
+      <div class="prose">
+        <p>Most duct leaks are hidden in attics, basements, wall cavities, and behind the air handler panel. A visual check finds the obvious disconnects, but it cannot tell you how much air the system loses. That is the job of a duct leakage tester.</p>
+
+        <h2>Who this helps</h2>
+        <p>Homeowners comparing quotes for duct sealing or a new system, builders and remodelers facing an energy code inspection, and technicians who want a number instead of a guess.</p>
+
+        <h2>What the tool is</h2>
+        <p>A duct leakage tester is a calibrated fan with a flow meter, paired with a digital manometer. Under <a href="https://www.resnet.us/wp-content/uploads/Std380-2022_Strk-Undrln_blk_wCover_cln3.pdf" target="_blank" rel="noopener">ANSI/RESNET/ICC 380-2022</a>, the fan has to be able to bring the ducts to 25 pascals (0.10 inch of water column). The manometer must be accurate to &plusmn;1% of reading or 0.25 Pa, whichever is greater, and the flow meter to within 5% of the measured flow. Calibration is checked on the manufacturer&rsquo;s schedule, or at least once a year if none is given.</p>
+        <p>The fan pushes or pulls air until the ducts hold 25 Pa, and the airflow needed to keep that pressure is the leakage. It is reported as <strong>CFM25</strong>: cubic feet per minute at 25 pascals.</p>
+
+        <h2>Two different tests</h2>
+        <p><a href="https://basc.pnnl.gov/resource-guides/total-duct-leakage-tests" target="_blank" rel="noopener">PNNL&rsquo;s Building America Solution Center</a> explains the difference. <strong>Total leakage</strong> counts every leak in the duct system, whether it leaks into the house or out of it. <strong>Leakage to outside</strong> counts only air lost outside the home&rsquo;s air barrier, such as into a vented attic or crawlspace. For that second test, a blower door holds the whole house at 25 Pa while the duct tester holds the ducts at 0 Pa compared with the house, so leaks into the living space drop out of the reading.</p>
+
+        <div class="callout">
+          <p><strong>Doing the math for your home:</strong> the <a href="https://codes.iccsafe.org/content/IECC2021P2/chapter-4-re-residential-energy-efficiency" target="_blank" rel="noopener">2021 IECC</a> limits total leakage on a finished system to 4.0 CFM25 per 100 square feet of conditioned floor area. For a 2,000 square foot home, that works out to 80 CFM25 or less. A rough-in test without the air handler installed has a tighter limit of 3.0, and systems located entirely inside the thermal envelope are allowed 8.0.</p>
+        </div>
+
+        <h2>Setup details that change the result</h2>
+        <p><a href="https://www.resnet.us/articles/technical-bulletin-duct-leakage-testing-for-hers-ratings/" target="_blank" rel="noopener">RESNET&rsquo;s July 2026 technical bulletin</a> lists the preparation steps from the standard. Small setup errors can make a leaky system look tight, or a tight one look leaky.</p>
+        <table class="compare-table">
+          <thead><tr><th>Setup step</th><th>What the procedure calls for</th><th>Why it matters</th></tr></thead>
+          <tbody>
+            <tr><td>Blower and exhaust fans</td><td>Set controls so the air handler blower stays off; turn off fans that change house pressure</td><td>Running fans shift pressures and skew airflow</td></tr>
+            <tr><td>Filters</td><td>Remove from the ducts and the air handler cabinet</td><td>A filter adds resistance between the tester and the ducts</td></tr>
+            <tr><td>Registers and grilles</td><td>Seal at the face and perimeter, or seal the boot if not yet installed</td><td>Open registers read as huge &ldquo;leaks&rdquo;</td></tr>
+            <tr><td>Tester connection</td><td>At the air handler blower compartment, or at the largest return only in limited cases</td><td>The return-grille method is allowed only with 3 or fewer returns, leakage under 50 CFM25, or restricted access</td></tr>
+            <tr><td>Pressure probe</td><td>Supply register closest to the air handler, main trunk at least 5 feet out, or the supply plenum</td><td>Probe location affects the pressure reading</td></tr>
+            <tr><td>Reading</td><td>Stabilize on a 1-second average, then record a 10-second average and photograph the display</td><td>Gives a stable average and a record of the result</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Reading the number</h2>
+        <p>Compare CFM25 to the floor area served by each system, not the whole house; <a href="https://basc.pnnl.gov/resource-guides/total-duct-leakage-tests" target="_blank" rel="noopener">PNNL&rsquo;s Building America Solution Center</a> notes limits are applied per system. A home with two furnaces needs two tests. The <a href="https://codes.iccsafe.org/content/IECC2021P2/chapter-4-re-residential-energy-efficiency" target="_blank" rel="noopener">2021 IECC</a> also requires a signed written report of the results for the code official. If you are paying for duct sealing, ask for a test before and after the work so you can see the change in CFM25.</p>
+
+        <h2>Limitations</h2>
+        <p>A CFM25 number tells you how much leaks, not where. Smoke, a fog machine, or an infrared camera can help find the leaks. Test results only apply to the system as tested; missing components or open dampers change the number. Code limits depend on the edition and amendments your town enforces, and existing homes are not always required to meet new-construction limits.</p>
+
+        <p><em>Not an endorsement: no tester, manometer, or sealing product is recommended here. HVAC Zone Inc is a multi-brand dealer, and the Hub is brand-neutral.</em></p>
+        <p>Want to know how much your ducts are losing? <a href="../index.html#contact">Request a consultation</a> with HVAC Zone for a site-specific duct assessment.</p>
+      </div>
+
+      <!--SERVICE-HELP--><aside class="service-help" style="margin:var(--space-8) auto 0;max-width:var(--content-narrow,720px);padding:18px 20px;border:1px solid var(--color-border);border-left:4px solid var(--color-primary);border-radius:12px;background:var(--color-surface)">
+          <p style="margin:0;font-size:var(--text-sm)"><b style="display:block;font-size:var(--text-base);margin-bottom:4px;color:var(--color-text)">Need help with this at your home or building?</b>HVAC Zone handles repairs, replacements and maintenance in Newark, neighboring towns and Essex County. See <a href="../services/air-conditioning-repair-replacement.html">Air Conditioning services</a> or call <a href="tel:+19736876386">(973) 687-6386</a> (open 24/7).</p>
+        </aside><!--/SERVICE-HELP-->
+
+      <div class="article-foot">
+        <div class="tag-row">
+          <span class="tag">Tools</span><span class="tag">Tools</span><span class="tag">Duct Leakage</span><span class="tag">Ductwork</span><span class="tag">Testing</span><span class="tag">CFM25</span><span class="tag">RESNET 380</span><span class="tag">IECC</span><span class="tag">Energy Codes</span>
+        </div>
+      </div>
+    </article>
+
+    <section class="related section section--tight">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Keep reading</span>
+          <h2>Related from the hub</h2>
+        </div>
+        <div class="article-grid">
+          <a href="duct-leakage-sealing-distribution-system.html" class="card" data-cat="building">
+            <div class="card-media">
+              <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Duct Leakage & Sealing: The Distribution System You're Forgetting"><rect width="400" height="225" fill="var(--color-surface-offset)"/><rect x="130" y="60" width="140" height="100" rx="8" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="2.5"/><text x="200" y="105" text-anchor="middle" font-family="Space Grotesk" font-size="14" fill="var(--color-primary)" font-weight="700">DUCT</text><text x="200" y="125" text-anchor="middle" font-family="Inter" font-size="10" fill="var(--color-text-muted)">leakage</text></svg>
+              <span class="card-cat">Ducts & Airflow</span>
+            </div>
+            <div class="card-body"><h3 class="card-title">Duct Leakage & Sealing: The Distribution System You're Forgetting</h3><div class="card-meta"><span>7 min read</span></div></div>
+          </a>
+          <a href="blower-door-testing-air-sealing-ach50-building-envelope.html" class="card" data-cat="building">
+            <div class="card-media">
+              <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Blower Door Testing and Air Sealing: The Hidden 30% Energy Waste in Homes"><rect width="400" height="225" fill="var(--color-surface-offset)"/><rect x="130" y="60" width="140" height="100" rx="8" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="2.5"/><text x="200" y="105" text-anchor="middle" font-family="Space Grotesk" font-size="14" fill="var(--color-primary)" font-weight="700">ACH</text><text x="200" y="125" text-anchor="middle" font-family="Inter" font-size="10" fill="var(--color-text-muted)">50</text></svg>
+              <span class="card-cat">Building Science</span>
+            </div>
+            <div class="card-body"><h3 class="card-title">Blower Door Testing and Air Sealing: The Hidden 30% Energy Waste in Homes</h3><div class="card-meta"><span>8 min read</span></div></div>
+          </a>
+          <a href="attic-ductwork-buried-encapsulated-ducts-thermal-losses-condensation-climate-zone-4a-iecc.html" class="card" data-cat="building">
+            <div class="card-media">
+              <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ducts in the Attic: How Much Heat They Lose, and What Burying or Encapsulating Them Can Fix"><rect width="400" height="225" fill="var(--color-surface-offset)"/><rect x="130" y="60" width="140" height="100" rx="8" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="2.5"/><text x="200" y="105" text-anchor="middle" font-family="Space Grotesk" font-size="14" fill="var(--color-primary)" font-weight="700">ATTIC</text><text x="200" y="125" text-anchor="middle" font-family="Inter" font-size="10" fill="var(--color-text-muted)">ducts</text></svg>
+              <span class="card-cat">Building Science</span>
+            </div>
+            <div class="card-body"><h3 class="card-title">Ducts in the Attic: How Much Heat They Lose, and What Burying or Encapsulating Them Can Fix</h3><div class="card-meta"><span>7 min read</span></div></div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand" aria-label="HVAC Zone home">
+            <img src="../img/hvac-zone-logo.png" alt="HVAC Zone Inc" class="brand-logo brand-logo--footer" width="56" height="44" />
+          </a>
+          <p>Heating and cooling repairs, replacements, maintenance, new installations and ductless systems in Newark, neighboring towns and Essex County, NJ.</p>
+          <p style="margin-top:var(--space-3)"><b style="color:var(--color-text)">HVAC Zone Inc</b><br /><a href="https://www.google.com/maps/search/?api=1&amp;query=142+Lincoln+Ave+Newark+NJ+07104" target="_blank" rel="noopener">142 Lincoln Ave, Newark, NJ 07104</a><br /><a href="tel:+19736876386">(973) 687-6386</a> · Open 24/7</p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul role="list">
+            <li><a href="../services/air-conditioning-repair-replacement.html">Air Conditioning</a></li>
+            <li><a href="../services/heating-repair-replacement.html">Heating (Furnaces &amp; Boilers)</a></li>
+            <li><a href="../services/heat-pumps-ductless.html">Heat Pumps &amp; Ductless</a></li>
+            <li><a href="../services/indoor-air-quality.html">Indoor Air Quality</a></li>
+            <li><a href="../index.html#pricing">Estimates &amp; Diagnostics</a></li>
+            <li><a href="../index.html#services">Light Commercial</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Service Areas</h4>
+          <ul role="list">
+            <li><a href="../service-areas/newark-nj-hvac.html">Newark</a></li>
+            <li><a href="../service-areas/belleville-nj-hvac.html">Belleville</a></li>
+            <li><a href="../service-areas/bloomfield-nj-hvac.html">Bloomfield</a></li>
+            <li><a href="../service-areas/east-orange-nj-hvac.html">East Orange</a></li>
+            <li><a href="../service-areas/irvington-nj-hvac.html">Irvington</a></li>
+            <li><a href="../service-areas/harrison-nj-hvac.html">Harrison</a></li>
+            <li><a href="../service-areas/kearny-nj-hvac.html">Kearny</a></li>
+            <li><a href="../service-areas/hillside-nj-hvac.html">Hillside</a></li>
+            <li><a href="../index.html#service-area">All of Essex County</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul role="list">
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../brands.html">Brands</a></li>
+            <li><a href="../hub.html">Information Hub</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+            <li><a href="tel:+19736876386">(973) 687-6386</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 HVAC Zone Inc · NJ Master HVACR Contractor, Lic. #19HC00897200 · Licensed &amp; Insured</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
