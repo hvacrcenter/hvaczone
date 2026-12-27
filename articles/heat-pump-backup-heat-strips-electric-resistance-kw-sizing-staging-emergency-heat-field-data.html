@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heat Pump Backup Heat Strips: How They Are Sized, Why They Cost More to Run, and What Field Data Shows | HVAC Zone</title>
+  <meta name="description" content="Electric heat strips back up most ducted heat pumps. How strip kW is sized, why staging matters, what triggers backup heat, and what NREL and Florida field studies found about how much it actually runs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b4f8a'/%3E%3Cpath d='M8 12h16M8 16h12M8 20h8' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://www.hvaczonenj.com/articles/heat-pump-backup-heat-strips-electric-resistance-kw-sizing-staging-emergency-heat-field-data.html",
+  "name": "Heat Pump Backup Heat Strips: How They Are Sized, Why They Cost More to Run, and What Field Data Shows",
+  "mainEntity": {
+    "@type": "Article",
+    "headline": "Heat Pump Backup Heat Strips: How They Are Sized, Why They Cost More to Run, and What Field Data Shows",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
+    "author": {
+      "@type": "Organization",
+      "name": "HVAC Zone Team",
+      "url": "https://www.hvaczonenj.com/hub.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "HVAC Zone Inc",
+      "@id": "https://www.hvaczonenj.com/#business",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.hvaczonenj.com/img/hvac-zone-logo.png"
+      }
+    }
+  }
+}
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html" class="brand" aria-label="HVAC Zone home">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="10" fill="url(#bg)"/>
+            <path d="M9 14h22M9 20h16M9 26h10" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="30" cy="26" r="2.4" fill="#e07a1a"/>
+            <defs><linearGradient id="bg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#0b4f8a"/><stop offset="1" stop-color="#072f54"/></linearGradient></defs>
+          </svg>
+          <span><span class="brand-name">HVAC<b>Zone</b></span><span class="brand-sub">NJ Master Contractor</span></span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" role="list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../index.html#services">Services</a></li>
+          <li><a href="../index.html#service-area">Service Areas</a></li>
+          <li><a href="../brands.html">Brands</a></li>
+          <li><a href="../hub.html" class="is-active">Information Hub</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode"></button>
+          <a href="tel:+19736876386" class="btn btn--primary header-cta">Call 24/7</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <header class="article-hero">
+      <div class="container container--prose">
+        <div class="article-meta">
+          <span class="badge cat-tag">Equipment</span>
+          <div class="article-byline">
+            <span class="avatar">HZ</span>
+            <span><strong>HVAC Zone Team</strong> · December 27, 2026 · 7 min read</span>
+          </div>
+        </div>
+        <h1>Heat Pump Backup Heat Strips: How They Are Sized, Why They Cost More to Run, and What Field Data Shows</h1>
+        <p class="article-lead">Most ducted heat pumps have electric resistance heat strips in the air handler for the coldest days. They keep the house warm, but every hour they run costs more than the heat pump alone. Field studies show how much they run, and why the answer is often more than it should be.</p>
+      </div>
+    </header>
+
+    <figure class="article-figure">
+      <svg viewBox="0 0 800 300" role="img" aria-label="Share of winter heating load met by the compressor versus backup heat at five NREL cold-climate sites, winter 2022 to 2023: compressor 73 to 93 percent, backup heat 7 to 27 percent">
+        <rect width="800" height="300" fill="var(--color-surface-offset)"/>
+        <text x="400" y="28" text-anchor="middle" font-family="Space Grotesk" font-size="15" fill="var(--color-text)" font-weight="700">Who Heated the House? Compressor vs. Backup Heat, Winter 2022-23</text>
+        <rect x="690" y="80" width="14" height="14" fill="#0f8a8a"/><text x="710" y="92" font-family="Inter" font-size="12" fill="var(--color-text)">Heat pump</text>
+        <rect x="690" y="106" width="14" height="14" fill="#c2410c"/><text x="710" y="118" font-family="Inter" font-size="12" fill="var(--color-text)">Backup heat</text>
+        <text x="110" y="80" text-anchor="end" font-family="Inter" font-size="12" fill="var(--color-text)">Site 2</text><rect x="120" y="62" width="465" height="26" fill="#0f8a8a"/><text x="352.5" y="80" text-anchor="middle" font-family="Inter" font-size="12" font-weight="700" fill="#ffffff">93%</text><rect x="585" y="62" width="35" height="26" fill="#c2410c"/><text x="628" y="80" font-family="Inter" font-size="12" font-weight="700" fill="var(--color-text)">7%</text><text x="110" y="120" text-anchor="end" font-family="Inter" font-size="12" fill="var(--color-text)">Site 5</text><rect x="120" y="102" width="420" height="26" fill="#0f8a8a"/><text x="330.0" y="120" text-anchor="middle" font-family="Inter" font-size="12" font-weight="700" fill="#ffffff">84%</text><rect x="540" y="102" width="80" height="26" fill="#c2410c"/><text x="628" y="120" font-family="Inter" font-size="12" font-weight="700" fill="var(--color-text)">16%</text><text x="110" y="160" text-anchor="end" font-family="Inter" font-size="12" fill="var(--color-text)">Site 6</text><rect x="120" y="142" width="425" height="26" fill="#0f8a8a"/><text x="332.5" y="160" text-anchor="middle" font-family="Inter" font-size="12" font-weight="700" fill="#ffffff">85%</text><rect x="545" y="142" width="75" height="26" fill="#c2410c"/><text x="628" y="160" font-family="Inter" font-size="12" font-weight="700" fill="var(--color-text)">15%</text><text x="110" y="200" text-anchor="end" font-family="Inter" font-size="12" fill="var(--color-text)">Site 8</text><rect x="120" y="182" width="365" height="26" fill="#0f8a8a"/><text x="302.5" y="200" text-anchor="middle" font-family="Inter" font-size="12" font-weight="700" fill="#ffffff">73%</text><rect x="485" y="182" width="135" height="26" fill="#c2410c"/><text x="628" y="200" font-family="Inter" font-size="12" font-weight="700" fill="var(--color-text)">27%</text><text x="110" y="240" text-anchor="end" font-family="Inter" font-size="12" fill="var(--color-text)">Site 10</text><rect x="120" y="222" width="460" height="26" fill="#0f8a8a"/><text x="350.0" y="240" text-anchor="middle" font-family="Inter" font-size="12" font-weight="700" fill="#ffffff">92%</text><rect x="580" y="222" width="40" height="26" fill="#c2410c"/><text x="628" y="240" font-family="Inter" font-size="12" font-weight="700" fill="var(--color-text)">8%</text>
+        <text x="400" y="286" text-anchor="middle" font-family="Inter" font-size="10" fill="var(--color-text-muted)">Source: NREL, Minimizing Auxiliary Heat Use for Cold Climate Operation of Air Source Heat Pumps (2025). Share of building heating load.</text>
+      </svg>
+    </figure>
+
+    <article class="section section--tight">
+      <div class="prose">
+        <p>A heat pump moves heat; a heat strip makes it from electricity, one for one. According to <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" target="_blank" rel="noopener">EIA</a>, 1 kilowatt-hour equals 3,412 Btu, so each kilowatt of strip heat adds about 3,412 Btu per hour and no more. A heat pump running normally delivers more heat than that for the same electricity, which is why the goal is to use strips only when needed.</p>
+
+        <h2>Who this helps</h2>
+        <p>Owners of ducted heat pumps with an electric air handler, people comparing replacement quotes, and anyone whose thermostat shows &ldquo;aux&rdquo; or &ldquo;emergency&rdquo; heat more than expected.</p>
+
+        <h2>How strip size is supposed to be chosen</h2>
+        <p>The <a href="https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/forced_air_hvac_guide.pdf" target="_blank" rel="noopener">DOE Building America design guide</a> says supplemental heat is needed when the outdoor temperature drops below the heat pump&rsquo;s balance point. It sizes the strips to cover the gap between the Manual J heating load and the heat pump&rsquo;s output at the winter design temperature, not the whole load, and it recommends that the strips be staged. <a href="https://restservice.epri.com/publicdownload/000000003002020864/0/Product" target="_blank" rel="noopener">Electric Power Research Institute (EPRI)</a> notes residential strips typically range from 5 to 20 kW and are often installed in stages, such as two 10 kW elements.</p>
+        <p>Staging matters because the controls can bring on only the heat needed. A larger strip kit may also need a larger electrical circuit, so it should be checked against the panel.</p>
+
+        <h2>What the field data shows</h2>
+        <p><a href="https://docs.nlr.gov/docs/fy25osti/91366.pdf" target="_blank" rel="noopener">National Renewable Energy Laboratory (NREL)</a> researchers monitored 12 variable-speed ducted heat pumps in cold-climate homes. In winter 2022&ndash;23, the compressor met 73 to 93 percent of the heating load at the five sites with electric backup, as the chart shows. The site with the most backup heat was undersized, and backup heat at that site also ran above its 35&deg;F lockout setting. In the previous winter, backup heat cut overall system efficiency by more than 30 percent at two sites.</p>
+        <p>The study found several triggers beyond cold weather:</p>
+        <ul>
+          <li><strong>Undersizing.</strong> Undersized systems leaned on backup heat; the two with extra heating capacity met over 95 percent of the load with the compressor.</li>
+          <li><strong>Defrost.</strong> Backup heat ran during or just after defrost at every site, and defrost was the main use of backup heat at 3 of 11 sites.</li>
+          <li><strong>Hidden faults.</strong> At one site, an undetected control or sensor fault left the system on backup heat only for about two months.</li>
+          <li><strong>Setback recovery.</strong> Backup heat can restore a setpoint quickly, but the authors say that can cancel out setback savings.</li>
+        </ul>
+        <p>An older <a href="https://publications.energyresearch.ucf.edu/wp-content/uploads/2018/06/FSEC-PF-362-01.pdf" target="_blank" rel="noopener">Florida Solar Energy Center</a> study of about 200 Central Florida homes found similar patterns. About 5 percent of audited homes had a non-heat-pump thermostat that ran the system on strips only. Some customers used &ldquo;Emergency Heat,&rdquo; which also runs strips only. Homes with deep night setbacks drew more power during the morning peak.</p>
+
+        <div class="callout">
+          <p><strong>Field note:</strong> check the basics before blaming the equipment. Confirm the thermostat is set up for a heat pump, that &ldquo;Emergency Heat&rdquo; is off, and how often &ldquo;Aux&rdquo; appears on mild days. Frequent backup heat above freezing usually points to settings, sizing, or a fault worth checking.</p>
+        </div>
+
+        <h2>Backup heat checklist</h2>
+        <table class="compare-table">
+          <thead><tr><th>What you notice</th><th>Possible cause</th><th>What to check</th></tr></thead>
+          <tbody>
+            <tr><td>&ldquo;Aux&rdquo; on most mornings</td><td>Setback recovery</td><td>Smaller setbacks or a heat pump recovery setting</td></tr>
+            <tr><td>Backup heat on mild days</td><td>Lockout settings or a fault</td><td>Thermostat lockouts and outdoor sensor</td></tr>
+            <tr><td>Bills jump in every cold snap</td><td>Undersized heat pump</td><td>Heating load versus capacity at design temperature</td></tr>
+            <tr><td>Short burst after defrost</td><td>Normal for many systems</td><td>Usually fine unless it runs long</td></tr>
+            <tr><td>Heats only on strips</td><td>Wrong thermostat type or Emergency Heat on</td><td>Thermostat type and mode</td></tr>
+          </tbody>
+        </table>
+
+        <h2>The bottom line</h2>
+        <p>Backup strips are useful insurance, especially for defrost and the coldest nights. The <a href="https://www.bpa.gov/-/media/Aep/energy-efficiency/momentum-savings/2019-bpa-heat-pump-field-study-final-report.pdf" target="_blank" rel="noopener">Bonneville Power Administration</a> calls the auxiliary heat and compressor lockout controls one of the most critical elements for heat pump efficiency. Right sizing, staging, and correct controls decide whether strips run a few hours a year or every morning. Our guides to <a href="heat-pump-thermostat-lockout-settings-aux-heat-compressor-lockout-dual-fuel-balance-point.html" target="_blank" rel="noopener">lockout settings</a> and <a href="heat-pump-defrost-cycle-explained-demand-vs-timed-defrost-aux-heat-field-data.html" target="_blank" rel="noopener">defrost cycles</a> go further.</p>
+
+        <h2>Limitations</h2>
+        <p>The <a href="https://docs.nlr.gov/docs/fy25osti/91366.pdf" target="_blank" rel="noopener">NREL study</a> covered 12 homes, mostly in the Northwest, and the Florida data is from 1999. Results in New Jersey homes will depend on the equipment, ductwork, and house.</p>
+
+        <p><em>Not an endorsement: no heat pump or air handler brand is recommended here. HVAC Zone Inc is a multi-brand dealer, and the Hub is brand-neutral.</em></p>
+        <p>Wondering how often your backup heat runs? <a href="../index.html#contact">Request a consultation</a> with HVAC Zone for a site-specific assessment of sizing, staging, and controls.</p>
+      </div>
+
+      <!--SERVICE-HELP--><aside class="service-help" style="margin:var(--space-8) auto 0;max-width:var(--content-narrow,720px);padding:18px 20px;border:1px solid var(--color-border);border-left:4px solid var(--color-primary);border-radius:12px;background:var(--color-surface)">
+          <p style="margin:0;font-size:var(--text-sm)"><b style="display:block;font-size:var(--text-base);margin-bottom:4px;color:var(--color-text)">Need help with this at your home or building?</b>HVAC Zone handles repairs, replacements and maintenance in Newark, neighboring towns and Essex County. See <a href="../services/heat-pumps-ductless.html">Heat Pumps &amp; Ductless services</a> or call <a href="tel:+19736876386">(973) 687-6386</a> (open 24/7).</p>
+        </aside><!--/SERVICE-HELP-->
+
+      <div class="article-foot">
+        <div class="tag-row">
+          <span class="tag">Equipment</span><span class="tag">Equipment</span><span class="tag">Heat Pumps</span><span class="tag">Backup Heat</span><span class="tag">Electric Resistance</span><span class="tag">Sizing</span><span class="tag">Field Data</span>
+        </div>
+      </div>
+    </article>
+
+    <section class="related section section--tight">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Keep reading</span>
+          <h2>Related from the hub</h2>
+        </div>
+        <div class="article-grid">
+          <a href="heat-pump-thermostat-lockout-settings-aux-heat-compressor-lockout-dual-fuel-balance-point.html" class="card" data-cat="smart">
+            <div class="card-media">
+              <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Heat Pump Thermostat Lockout Settings: Aux Heat, Compressor Lockout, and Dual-Fuel Switchover Explained"><rect width="400" height="225" fill="var(--color-surface-offset)"/><rect x="130" y="60" width="140" height="100" rx="8" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="2.5"/><text x="200" y="105" text-anchor="middle" font-family="Space Grotesk" font-size="14" fill="var(--color-primary)" font-weight="700">HP</text><text x="200" y="125" text-anchor="middle" font-family="Inter" font-size="10" fill="var(--color-text-muted)">lockout</text></svg>
+              <span class="card-cat">Smart Tech</span>
+            </div>
+            <div class="card-body"><h3 class="card-title">Heat Pump Thermostat Lockout Settings: Aux Heat, Compressor Lockout, and Dual-Fuel Switchover Explained</h3><div class="card-meta"><span>7 min read</span></div></div>
+          </a>
+          <a href="heat-pump-defrost-cycle-explained-demand-vs-timed-defrost-aux-heat-field-data.html" class="card" data-cat="equipment">
+            <div class="card-media">
+              <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Heat Pump Defrost Cycles Explained: What Is Normal, Timed vs. Demand Defrost, and What Field Data Shows"><rect width="400" height="225" fill="var(--color-surface-offset)"/><rect x="130" y="60" width="140" height="100" rx="8" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="2.5"/><text x="200" y="105" text-anchor="middle" font-family="Space Grotesk" font-size="14" fill="var(--color-primary)" font-weight="700">DEF</text><text x="200" y="125" text-anchor="middle" font-family="Inter" font-size="10" fill="var(--color-text-muted)">defrost</text></svg>
+              <span class="card-cat">Equipment</span>
+            </div>
+            <div class="card-body"><h3 class="card-title">Heat Pump Defrost Cycles Explained: What Is Normal, Timed vs. Demand Defrost, and What Field Data Shows</h3><div class="card-meta"><span>7 min read</span></div></div>
+          </a>
+          <a href="cold-climate-heat-pumps-electrification.html" class="card" data-cat="equipment">
+            <div class="card-media">
+              <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cold-Climate Heat Pumps & Electrification: What Actually Works"><rect width="400" height="225" fill="var(--color-surface-offset)"/><rect x="130" y="60" width="140" height="100" rx="8" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="2.5"/><text x="200" y="105" text-anchor="middle" font-family="Space Grotesk" font-size="14" fill="var(--color-primary)" font-weight="700">CC</text><text x="200" y="125" text-anchor="middle" font-family="Inter" font-size="10" fill="var(--color-text-muted)">cold climate</text></svg>
+              <span class="card-cat">Heat Pumps & Electrification</span>
+            </div>
+            <div class="card-body"><h3 class="card-title">Cold-Climate Heat Pumps & Electrification: What Actually Works</h3><div class="card-meta"><span>7 min read</span></div></div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand" aria-label="HVAC Zone home">
+            <img src="../img/hvac-zone-logo.png" alt="HVAC Zone Inc" class="brand-logo brand-logo--footer" width="56" height="44" />
+          </a>
+          <p>Heating and cooling repairs, replacements, maintenance, new installations and ductless systems in Newark, neighboring towns and Essex County, NJ.</p>
+          <p style="margin-top:var(--space-3)"><b style="color:var(--color-text)">HVAC Zone Inc</b><br /><a href="https://www.google.com/maps/search/?api=1&amp;query=142+Lincoln+Ave+Newark+NJ+07104" target="_blank" rel="noopener">142 Lincoln Ave, Newark, NJ 07104</a><br /><a href="tel:+19736876386">(973) 687-6386</a> · Open 24/7</p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul role="list">
+            <li><a href="../services/air-conditioning-repair-replacement.html">Air Conditioning</a></li>
+            <li><a href="../services/heating-repair-replacement.html">Heating (Furnaces &amp; Boilers)</a></li>
+            <li><a href="../services/heat-pumps-ductless.html">Heat Pumps &amp; Ductless</a></li>
+            <li><a href="../services/indoor-air-quality.html">Indoor Air Quality</a></li>
+            <li><a href="../index.html#pricing">Estimates &amp; Diagnostics</a></li>
+            <li><a href="../index.html#services">Light Commercial</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Service Areas</h4>
+          <ul role="list">
+            <li><a href="../service-areas/newark-nj-hvac.html">Newark</a></li>
+            <li><a href="../service-areas/belleville-nj-hvac.html">Belleville</a></li>
+            <li><a href="../service-areas/bloomfield-nj-hvac.html">Bloomfield</a></li>
+            <li><a href="../service-areas/east-orange-nj-hvac.html">East Orange</a></li>
+            <li><a href="../service-areas/irvington-nj-hvac.html">Irvington</a></li>
+            <li><a href="../service-areas/harrison-nj-hvac.html">Harrison</a></li>
+            <li><a href="../service-areas/kearny-nj-hvac.html">Kearny</a></li>
+            <li><a href="../service-areas/hillside-nj-hvac.html">Hillside</a></li>
+            <li><a href="../index.html#service-area">All of Essex County</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul role="list">
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../brands.html">Brands</a></li>
+            <li><a href="../hub.html">Information Hub</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+            <li><a href="tel:+19736876386">(973) 687-6386</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 HVAC Zone Inc · NJ Master HVACR Contractor, Lic. #19HC00897200 · Licensed &amp; Insured</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
