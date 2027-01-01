@@ -114,6 +114,36 @@ def build_home_preview(arts):
     return "\n".join(cards)
 
 
+CANONICAL_BASE = "https://www.hvaczonenj.com/"
+
+
+def apply_canonicals():
+    """Point every page at its official www.hvaczonenj.com address (idempotent)."""
+    import re
+    n = 0
+    for folder in ("", "articles", "services", "service-areas"):
+        for name in sorted(os.listdir(os.path.join(ROOT, folder))):
+            # Skip the Google verification file; it must stay byte-for-byte.
+            if not name.endswith(".html") or name.startswith("google"):
+                continue
+            rel = f"{folder}/{name}" if folder else name
+            path = os.path.join(ROOT, rel)
+            with open(path, "r", encoding="utf-8", newline="") as f:
+                old = f.read()
+            url = CANONICAL_BASE + ("" if rel == "index.html" else rel)
+            head, sep, rest = old.partition("</head>")
+            if not sep or "</title>" not in head:
+                raise SystemExit(f"No <head>/<title> in {rel}; canonical not added")
+            head = re.sub(r'\n[ \t]*<link rel="canonical"[^>]*>', "", head)
+            head = head.replace("</title>", f'</title>\n  <link rel="canonical" href="{url}" />', 1)
+            new = head + sep + rest
+            if new != old:
+                with open(path, "w", encoding="utf-8", newline="") as f:
+                    f.write(new)
+            n += 1
+    print(f"Canonical links set on {n} pages.")
+
+
 def main():
     arts = load_articles()
     print(f"Loaded {len(arts)} articles from manifest.")
@@ -133,6 +163,8 @@ def main():
     with open(home_path, "w", encoding="utf-8") as f:
         f.write(home)
     print("Regenerated index.html hub preview.")
+
+    apply_canonicals()
 
     print("Build complete. Redeploy the site to publish changes.")
 
